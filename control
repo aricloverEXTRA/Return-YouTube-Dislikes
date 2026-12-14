@@ -1,7 +1,6 @@
 Package: weeb.lillie.youtubedislikesreturn
 Name: Return YouTube Dislike
 Version: 1.15.3
->>>>>>> e772623 (Update control)
 Architecture: iphoneos-arm
 Description: Brings Back Dislikes On iOS YouTube
 Maintainer: PoomSmart and kirb <ytdislikesreturn@gmail.com>
