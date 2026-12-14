@@ -44,6 +44,10 @@ BOOL ForceShowActionBarCounts() {
     return [[NSUserDefaults standardUserDefaults] boolForKey:ForceActionBarCountsKey];
 }
 
+BOOL TextFormat() {
+    return [[NSUserDefaults standardUserDefaults] boolForKey:TextFormatKey];
+}
+
 void enableVoteSubmission(BOOL enabled) {
     [[NSUserDefaults standardUserDefaults] setBool:enabled forKey:EnableVoteSubmissionKey];
 }

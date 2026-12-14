@@ -10,6 +10,7 @@ BOOL ExactDislikeNumber();
 BOOL UseRawData();
 BOOL UseRYDLikeData();
 BOOL ForceShowActionBarCounts();
+BOOL TextFormat();
 
 void enableVoteSubmission(BOOL enabled);
 
@@ -20,5 +21,6 @@ void enableVoteSubmission(BOOL enabled);
 #define UseRawDataKey @"RYD-USE-RAW-DATA"
 #define UseRYDLikeDataKey @"RYD-USE-LIKE-DATA"
 #define ForceActionBarCountsKey @"RYD-FORCE-ACTION-BAR-COUNTS"
+#define TextFormatKey @"RYD-TEXT-FORMAT"
 
 #endif
