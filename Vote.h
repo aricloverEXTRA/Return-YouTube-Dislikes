@@ -5,6 +5,7 @@
 #import <Foundation/NSDictionary.h>
 #import <Foundation/NSString.h>
 #import <Foundation/NSValue.h>
+#import "TweakSettings.h"
 
 NSString *formattedLongNumber(NSNumber *number, NSString *error);
 NSString *getNormalizedLikes(NSNumber *likeNumber, NSString *error);
